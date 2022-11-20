@@ -19,7 +19,7 @@ After I had the tile selection working, I needed to make it so tiles could be pl
 
 ![Screen Shot 11-20-22 at 02 19 PM](https://user-images.githubusercontent.com/62392847/202924322-54d3a9e3-43c3-454f-95dd-f61593b07cfd.PNG)
 
-### Creating Custom ActionEvents & Responding From The Client
+### Creating & Responding To ActionEvents
 
 Like I realized earlier, to keep the class interactions as separate as possible, I needed to make my own `ActionListener` and `ActionEvent` classes to respond to dispatched events. 
 
