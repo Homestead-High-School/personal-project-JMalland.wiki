@@ -1,3 +1,4 @@
+### Getting Words & Understanding Parsing
 To make the game Scrabble, the first thing I looked into was getting a list of valid Scrabble words and parsing it into a `TreeMap<>` for easy access. The word list is 279,000 words long, and took forever to load into Github, because I screwed up the file a few times, and needed to wait for it to load, so I could delete it and try again once more. 
 
 Once I got it though, I started working on my `Main.java` program which parses the file. My original thought, for speed efficiency, was to store the words in a `TreeMap<>` of Characters split up per each letter, which would then be stored in a `HashMap<String, String>` which stores each word as the key, and its definition as the value. The end result ended up being structured like this: `TreeMap<Character, HashMap<String, String>>`.
