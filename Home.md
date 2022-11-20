@@ -1,6 +1,6 @@
 Welcome to the personal-project-JMalland wiki!
 
-## Table Of Contents:
+## Table Of Contents
 | Day |  Title |
 |-----|--------|
 |  1  |  [Getting Words & Understanding Parsing](https://github.com/Homestead-High-School/personal-project-JMalland/wiki/Day-01:-Words-and-Parsing#getting-words--understanding-parsing)  |
