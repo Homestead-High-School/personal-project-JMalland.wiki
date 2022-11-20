@@ -10,7 +10,7 @@ Now that the board displays properly and the menu is slightly interactive, I wan
 
 To ensure the tiles couldn't be overwritten, I needed to make separate methods to tell **A:** _What tile is selected_, **B:** _Where was it directed to_, and **C:** _What needs to be swapped_. With this, I also needed to figure out how to throw `ActionEvents` from the JFrame so the Main program can respond accordingly, because I wanted the class interactions to be as distinctly separate as possible.
 
-### Understanding What Tile Selection And What's Happening
+### Understanding Tile Selection And What's Happening
 To tell which tile was selected, I created a variable to hold the index of the tile, and a `selectTile()` method to clearly mark the selected tile by changing its border color. The handy thing about this method is that it works both ways, so if a tile gets recalled, it can run `selectTile()` to deselect the tile after recalling it.
 
 ![Screen Shot 11-20-22 at 02 10 PM](https://user-images.githubusercontent.com/62392847/202923844-411b9b59-5e4f-4419-a06d-e55996780bbf.PNG)
