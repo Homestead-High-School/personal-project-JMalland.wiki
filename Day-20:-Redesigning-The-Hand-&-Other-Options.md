@@ -9,7 +9,7 @@ The new design I needed was such that the Quit button was to the left of the til
 
 ![image](https://user-images.githubusercontent.com/62392847/202927873-f453a05b-a1fd-4651-afb5-ffd49de1d471.png)
 
-### Designing Below The Hand
+### Designing Beneath The Hand
 
 To make the buttons beneath the Hand, I needed to make a new JPanel to hold them and offset them.
 
