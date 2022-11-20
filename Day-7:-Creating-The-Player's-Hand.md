@@ -2,4 +2,4 @@ Now that the board draws properly and the main menu can be displayed and interac
 
 Anyway, using my `GridPanel` class, I created each tile of the Hand in a for-loop, and added it into the JPanel. To make them more visibly important, I made them larger than the board tiles, and of deeper color.
 
-![Screen Shot 11-20-22 at 01 55 PM](https://user-images.githubusercontent.com/62392847/202923195-d51af8fe-b61c-4f07-9b8a-398bf14c4f5e.PNG)
+![Screen Shot 11-20-22 at 01 57 PM](https://user-images.githubusercontent.com/62392847/202923268-9b6c7003-9fd9-4ba9-968b-da9dc6c6b6ed.PNG)
