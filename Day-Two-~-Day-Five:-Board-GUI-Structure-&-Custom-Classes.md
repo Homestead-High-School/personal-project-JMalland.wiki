@@ -1,3 +1,5 @@
+### Board GUI Structure
+
 To make the appearance of the Scrabble board, I ended up making a 2D array in the Scrabble class, where each tile is represented by a number. I tried to find the most efficient way to generate the board, which ultimately ended up being two nested for-loops, creating each Tile and adding them into the JPanel. 
 
 ![Screen Shot 11-20-22 at 01 10 PM](https://user-images.githubusercontent.com/62392847/202921138-04918338-7a66-4a79-8d74-adcdc0ab5324.PNG)
