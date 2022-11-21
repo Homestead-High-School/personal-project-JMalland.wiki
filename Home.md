@@ -1,4 +1,4 @@
-Welcome to the personal-project-JMalland wiki!
+Welcome to Jacob Malland's Personal Project Wiki!
 
 ## Table Of Contents
 | Day |  Title |
