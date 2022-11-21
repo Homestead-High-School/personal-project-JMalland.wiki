@@ -17,4 +17,5 @@ To make the buttons beneath the Hand, I needed to make a new JPanel to hold them
 
 My end result ended up looking like this, and while I'm not completely sure about my color choice, it seems to work with what I've done. The most irritating problem of this development is that it completely screwed up the resizing and component positioning on Apple computers.
 
-![Screen Shot 2022-11-21 at 9 51 19 AM](https://user-images.githubusercontent.com/62392847/203099302-b823d84b-286d-4f29-aa22-3bd06713c21d.png)
+![Screen Shot 2022-11-21 at 9 56 23 AM](https://user-images.githubusercontent.com/62392847/203100265-b4bb881e-bfb3-45b6-9787-12935177fefb.png)
+
