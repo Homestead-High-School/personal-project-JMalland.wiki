@@ -19,3 +19,4 @@ Welcome to the personal-project-JMalland wiki!
 |  18 ~ 19  |  [Creating Custom Dialogue](https://github.com/Homestead-High-School/personal-project-JMalland/wiki/Day-18-~-Day-19:-Making-Confirmational-Dialogue#creating-custom-dialogue)  |
 |  20  |  [Redesigning The Hand](https://github.com/Homestead-High-School/personal-project-JMalland/wiki/Day-20:-Redesigning-The-Hand-&-Other-Options#redesigning-the-hand)  |
 |  20  |  [Redesigning The Hand & Other Options](https://github.com/Homestead-High-School/personal-project-JMalland/wiki/Day-20:-Redesigning-The-Hand-&-Other-Options)  |  [Designing Beneath The Hand](https://github.com/Homestead-High-School/personal-project-JMalland/wiki/Day-20:-Redesigning-The-Hand-&-Other-Options#designing-beneath-the-hand)  |
+|  21  |  [Resources Used In Development](https://github.com/Homestead-High-School/personal-project-JMalland/wiki/Resources)  |
