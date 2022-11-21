@@ -14,8 +14,6 @@
 |[How To Set Color Opacity Without RGB](https://stackoverflow.com/questions/29379441/java-set-transparency-on-color-color-without-using-rgbs)|
 |[How To Set Background Color Of A Button](https://stackoverflow.com/questions/6256483/how-to-set-the-button-color-of-a-jbutton-not-background-color)|
 |[How To Position Text On A Button](https://stackoverflow.com/questions/5378052/positioning-string-in-graphic-java)|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[Hexadecimal Colors For UIs](htmlcolorcodes.com)|
+|[How To Set Stroke Thickness When Painting Components](https://stackoverflow.com/questions/4219511/draw-rectangle-border-thickness)|
+|[How To Draw A Rounded Border](https://stackoverflow.com/questions/13866252/button-with-round-edges)|
+|[Hexadecimal Colors For GUIs](htmlcolorcodes.com)|
