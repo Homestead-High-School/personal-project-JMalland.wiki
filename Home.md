@@ -1,4 +1,4 @@
-Welcome to Jacob Malland's Personal Project Wiki!
+Welcome to Jacob Malland's Personal Interest Project!
 
 ## Table Of Contents
 | Day |  Title |
